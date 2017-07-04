@@ -29,3 +29,6 @@ $ git clone https://github.com/arguiot/DisplayJS
 ```
 #### OR
 Download files from the [releases](https://github.com/arguiot/DisplayJS/releases)
+
+## Then:
+After installing DisplayJS, read the basic page 😊.
