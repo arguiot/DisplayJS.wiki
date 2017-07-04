@@ -31,8 +31,8 @@ var lines = [
 ]
 var text = $.select(".text")
 
-for (var i = lines.length - 1; i >= 0; i--) {
-	$.append(text, i + " " + lines[i] + "<br>")
+for (let i in lines) {
+	$.append(text, i + " " + i + "<br>")
 }
 ```
 ----
