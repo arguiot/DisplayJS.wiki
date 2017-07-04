@@ -11,7 +11,7 @@ The main function of DisplayJS is the `$.var()` function. This function helps yo
 
 Well, it's super simple. Just look at the example below:
 
-HTMl:
+HTML:
 ```html
 <p var="myVar"></p>
 ```
