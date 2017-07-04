@@ -8,6 +8,7 @@ I truly believe that if you guys want to create something but you don't want you
 
 The main function of DisplayJS is the `$.var()` function. This function helps you rendering variables on the DOM at 10^99999999 km/h (pretty fast though 😂).
 >How to use it?
+
 Well, it's super simple. Just look at the example below:
 
 HTMl:
@@ -25,8 +26,10 @@ $.var();
 ```
 And this piece of code should give:
 >Hello World
+
 So, this was the primary usage of this function, but it also takes arguments.
 Here is how the function works:
+
 ```javascript
 $.var(push) // push if the render interval in milliseconds, but if push = true, the live method is called. ⚠️ We don't recommend using the live method because it's currently unstable
 // -> Will render the variables
