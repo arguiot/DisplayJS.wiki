@@ -6,6 +6,7 @@ I truly believe that if you guys want to create something but you don't want you
 
 # Basics
 
+## $.var()
 The main function of DisplayJS is the `$.var()` function. This function helps you rendering variables on the DOM at 10^99999999 km/h (pretty fast though 😂).
 >How to use it?
 
@@ -36,6 +37,36 @@ $.var(push) // push if the render interval in milliseconds, but if push = true, 
 // -> Will also call the if else rendering method (see on the if...else page)
 ```
 As I said, do not use the live rendering method, because it requires to be in an array, not in the window and also requires to have an object that changes at least every 100ms.
+
+## $.target()
+The target function is also super important. This function is basically the link between variables and inputs. We'll see how cool 😎 is this function through a concrete example 😉.
+
+Let's say you have a text input and you want to reproduce the content of this input on an element in your page, or you have a search engine and you want to do like Google when you start typing. To do that, there is multiple way, the first one is incredibly easy with DisplayJS, the other one is also easy, but a bit harder if you don't know anything about AJAX. Hopefully, for ajax, I have something for you that you'll see in the ajax page.
+
+But, let's focus on a simple example.
+
+HTML:
+```html
+<input target="name" placeholder="What's your name?">
+<h1>Hello <span var="name"></span>!</h1>
+```
+JS:
+```javascript
+// declaring the $ var as a display.js class
+var $ = new DisplayJS(window)
+// asigning a value for the var name
+var name = "DisplayJS users"
+// render a first time the vars, but not required
+$.var()
+// rendering all the inputs
+$.target()
+```
+This snippet will, when you start typing your name, say:
+>Hello + your name
+
+You can try it on the example section [here](https://display.js.org/#cp_embed_yXaVmO)
+
+Now, you can continue reading the docs in the way you want to understand DisplayJS 😊
 ----
 
 ### ⚠️ Questions?
