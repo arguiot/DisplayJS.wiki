@@ -3,4 +3,5 @@
 - [Getting Started: Installation](https://github.com/arguiot/DisplayJS/wiki/Getting-Started:-installation)
 - [The Basics (`$.var()` + `$.target()`)](https://github.com/arguiot/DisplayJS/wiki/The-basics)
 - #### Reference
+  * [If...else](https://github.com/arguiot/DisplayJS/wiki/If...else)
   * [`$.xss()`](https://github.com/arguiot/DisplayJS/wiki/$.xss())
