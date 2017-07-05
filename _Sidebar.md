@@ -6,3 +6,4 @@
   * [If...else](https://github.com/arguiot/DisplayJS/wiki/If...else)
   * [`$.xss()`](https://github.com/arguiot/DisplayJS/wiki/$.xss())
   * [`$.repeat()`](https://github.com/arguiot/DisplayJS/wiki/$.repeat())
+  * [`$.custom()`](https://github.com/arguiot/DisplayJS/wiki/$.custom())
