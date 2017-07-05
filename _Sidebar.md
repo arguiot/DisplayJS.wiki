@@ -7,3 +7,4 @@
   * [`$.xss()`](https://github.com/arguiot/DisplayJS/wiki/$.xss())
   * [`$.repeat()`](https://github.com/arguiot/DisplayJS/wiki/$.repeat())
   * [`$.custom()`](https://github.com/arguiot/DisplayJS/wiki/$.custom())
+  * [`$.live()`](https://github.com/arguiot/DisplayJS/wiki/$.live())
