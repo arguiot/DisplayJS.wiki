@@ -8,3 +8,4 @@
   * [`$.repeat()`](https://github.com/arguiot/DisplayJS/wiki/$.repeat())
   * [`$.custom()`](https://github.com/arguiot/DisplayJS/wiki/$.custom())
   * [`$.live()`](https://github.com/arguiot/DisplayJS/wiki/$.live())
+  * [`$.onEvent()`](https://github.com/arguiot/DisplayJS/wiki/$.onEvent())
