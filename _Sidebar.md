@@ -11,3 +11,4 @@
   * [`$.live()`](https://github.com/arguiot/DisplayJS/wiki/$.live())
   * [`$.onEvent()`](https://github.com/arguiot/DisplayJS/wiki/$.onEvent())
   * [`$.all()`](https://github.com/arguiot/DisplayJS/wiki/$.all())
+  * [`$.clone()`](https://github.com/arguiot/DisplayJS/wiki/$.clone())
