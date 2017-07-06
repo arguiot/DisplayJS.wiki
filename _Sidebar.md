@@ -9,3 +9,4 @@
   * [`$.custom()`](https://github.com/arguiot/DisplayJS/wiki/$.custom())
   * [`$.live()`](https://github.com/arguiot/DisplayJS/wiki/$.live())
   * [`$.onEvent()`](https://github.com/arguiot/DisplayJS/wiki/$.onEvent())
+  * [`$.all()`](https://github.com/arguiot/DisplayJS/wiki/$.all())
