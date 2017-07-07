@@ -3,6 +3,7 @@
 - [Getting Started: Installation](https://github.com/arguiot/DisplayJS/wiki/Getting-Started:-installation)
 - [The Basics (`$.var()` + `$.target()`)](https://github.com/arguiot/DisplayJS/wiki/The-basics:-$.var()---$.target())
 - #### Reference
+  * [`$.select()`](https://github.com/arguiot/DisplayJS/wiki/$.select())
   * [Text related](https://github.com/arguiot/DisplayJS/wiki/Text-related)
   * [If...else](https://github.com/arguiot/DisplayJS/wiki/If...else)
   * [`$.xss()`](https://github.com/arguiot/DisplayJS/wiki/$.xss())
@@ -12,4 +13,4 @@
   * [`$.onEvent()`](https://github.com/arguiot/DisplayJS/wiki/$.onEvent())
   * [`$.all()`](https://github.com/arguiot/DisplayJS/wiki/$.all())
   * [`$.clone()`](https://github.com/arguiot/DisplayJS/wiki/$.clone())
-  * [`$is()`](https://github.com/arguiot/DisplayJS/wiki/$.is())
+  * [`$.is()`](https://github.com/arguiot/DisplayJS/wiki/$.is())
