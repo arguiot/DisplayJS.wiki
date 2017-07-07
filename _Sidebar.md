@@ -15,3 +15,4 @@
   * [`$.clone()`](https://github.com/arguiot/DisplayJS/wiki/$.clone())
   * [`$.is()`](https://github.com/arguiot/DisplayJS/wiki/$.is())
   * [`$.valEmpty()`](https://github.com/arguiot/DisplayJS/wiki/$.valEmpty())
+  * [`$.remove()`](https://github.com/arguiot/DisplayJS/wiki/$.remove())
