@@ -12,3 +12,4 @@
   * [`$.onEvent()`](https://github.com/arguiot/DisplayJS/wiki/$.onEvent())
   * [`$.all()`](https://github.com/arguiot/DisplayJS/wiki/$.all())
   * [`$.clone()`](https://github.com/arguiot/DisplayJS/wiki/$.clone())
+  * [`$is()`](https://github.com/arguiot/DisplayJS/wiki/$.is())
