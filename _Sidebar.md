@@ -17,3 +17,4 @@
   * [`$.is()`](https://github.com/arguiot/DisplayJS/wiki/$.is())
   * [`$.valEmpty()`](https://github.com/arguiot/DisplayJS/wiki/$.valEmpty())
   * [`$.remove()`](https://github.com/arguiot/DisplayJS/wiki/$.remove())
+  * [`$.show()` & `$.hide()`](https://github.com/arguiot/DisplayJS/wiki/$.show()-&-$.hide())
