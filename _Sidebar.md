@@ -18,3 +18,4 @@
   * [`$.valEmpty()`](https://github.com/arguiot/DisplayJS/wiki/$.valEmpty())
   * [`$.remove()`](https://github.com/arguiot/DisplayJS/wiki/$.remove())
   * [`$.show()` & `$.hide()`](https://github.com/arguiot/DisplayJS/wiki/$.show()-&-$.hide())
+  * [`$.ajax()`](https://github.com/arguiot/DisplayJS/wiki/$.ajax())
