@@ -20,3 +20,4 @@
   * [`$.show()` & `$.hide()`](https://github.com/arguiot/DisplayJS/wiki/$.show()-&-$.hide())
   * [`$.ajax()`](https://github.com/arguiot/DisplayJS/wiki/$.ajax())
   * [Class Related](https://github.com/arguiot/DisplayJS/wiki/Class-related)
+  * [`$.css()`](https://github.com/arguiot/DisplayJS/wiki/$.css())
