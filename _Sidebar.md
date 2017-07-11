@@ -26,3 +26,4 @@
   * [`$.extend()`](https://github.com/arguiot/DisplayJS/wiki/$.extend())
   - #### Math / array manipulation
      * [`$.range()`](https://github.com/arguiot/DisplayJS/wiki/$.range())
+     * [`$.arange()`](https://github.com/arguiot/DisplayJS/wiki/$.arange())
