@@ -23,3 +23,4 @@
   * [`$.css()`](https://github.com/arguiot/DisplayJS/wiki/$.css())
   * [`$.getStyle()`](https://github.com/arguiot/DisplayJS/wiki/$.getStyle())
   * [Fade effects](https://github.com/arguiot/DisplayJS/wiki/Fade-effects)
+  * [`$.extend()`](https://github.com/arguiot/DisplayJS/wiki/$.extend())
