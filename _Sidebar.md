@@ -28,3 +28,4 @@
      * [`$.range()`](https://github.com/arguiot/DisplayJS/wiki/$.range())
      * [`$.arange()`](https://github.com/arguiot/DisplayJS/wiki/$.arange())
      * [`$.linespace()`](https://github.com/arguiot/DisplayJS/wiki/$.linespace())
+     * [`$.reshape()`](https://github.com/arguiot/DisplayJS/wiki/$.reshape())
