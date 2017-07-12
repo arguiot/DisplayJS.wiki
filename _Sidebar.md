@@ -31,3 +31,4 @@
      * [`$.reshape()`](https://github.com/arguiot/DisplayJS/wiki/$.reshape())
      * [`$.sum()`](https://github.com/arguiot/DisplayJS/wiki/$.sum())
      * [`$.multiply()`](https://github.com/arguiot/DisplayJS/wiki/$.multiply())
+     * [`$.flatten()`](https://github.com/arguiot/DisplayJS/wiki/$.flatten())
