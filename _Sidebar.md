@@ -30,3 +30,4 @@
      * [`$.linespace()`](https://github.com/arguiot/DisplayJS/wiki/$.linespace())
      * [`$.reshape()`](https://github.com/arguiot/DisplayJS/wiki/$.reshape())
      * [`$.sum()`](https://github.com/arguiot/DisplayJS/wiki/$.sum())
+     * [`$.multiply()`](https://github.com/arguiot/DisplayJS/wiki/$.multiply())
