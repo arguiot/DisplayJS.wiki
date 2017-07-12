@@ -2,7 +2,7 @@
 <p align="center">
   <img src="https://rawgit.com/arguiot/DisplayJS/master/docs/img/logo.svg" width="256">
 <br/>
-A simple JavaScrip framework for building ambitious UIs.
+A simple JavaScript framework for building ambitious UIs.
 <br/>
 ⚠️ I'm still developing DisplayJS - this is not the final version - the docs aren't fully written, so wait a bit before downloading and using DisplayJS. Just ⭐️ the project to remember 😊
 
