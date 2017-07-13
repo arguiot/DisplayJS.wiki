@@ -4,7 +4,8 @@
 <br/>
 A simple JavaScript framework for building ambitious UIs.
 <br/>
-⚠️ I'm still developing DisplayJS - this is not the final version - the docs aren't fully written, so wait a bit before downloading and using DisplayJS. Just ⭐️ the project to remember 😊
+⚠️ Display is in BETA, you can use it, but it might change.  
+By the way, you can ⭐️ the project to support it 😊
 
 [![GitHub release](https://img.shields.io/github/release/arguiot/DisplayJS.svg)](https://github.com/arguiot/DisplayJS/releases)
 [![Build Status](https://travis-ci.org/arguiot/DisplayJS.svg?branch=master)](https://travis-ci.org/arguiot/DisplayJS)
