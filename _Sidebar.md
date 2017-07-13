@@ -33,3 +33,4 @@
      * [`$.multiply()`](https://github.com/arguiot/DisplayJS/wiki/$.multiply())
      * [`$.flatten()`](https://github.com/arguiot/DisplayJS/wiki/$.flatten())
      * [`$.drop()`](https://github.com/arguiot/DisplayJS/wiki/$.drop())
+     * [`$.isIn()`](https://github.com/arguiot/DisplayJS/wiki/$.isIn())
