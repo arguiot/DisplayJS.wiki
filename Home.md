@@ -5,6 +5,7 @@
 A simple JavaScript framework for building ambitious UIs.
 <br/>
 ⚠️ Display is in BETA, you can use it, but it might change.  
+
 By the way, you can ⭐️ the project to support it 😊
 
 [![GitHub release](https://img.shields.io/github/release/arguiot/DisplayJS.svg)](https://github.com/arguiot/DisplayJS/releases)
