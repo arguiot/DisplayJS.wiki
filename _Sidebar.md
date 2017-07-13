@@ -34,3 +34,4 @@
      * [`$.flatten()`](https://github.com/arguiot/DisplayJS/wiki/$.flatten())
      * [`$.drop()`](https://github.com/arguiot/DisplayJS/wiki/$.drop())
      * [`$.isIn()`](https://github.com/arguiot/DisplayJS/wiki/$.isIn())
+     * [`$.rmFromArray()`](https://github.com/arguiot/DisplayJS/wiki/$.rmFromArray())
