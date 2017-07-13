@@ -36,3 +36,4 @@
      * [`$.isIn()`](https://github.com/arguiot/DisplayJS/wiki/$.isIn())
      * [`$.rmFromArray()`](https://github.com/arguiot/DisplayJS/wiki/$.rmFromArray())
      * [`$.average()`](https://github.com/arguiot/DisplayJS/wiki/$.average())
+     * [`$.median()`](https://github.com/arguiot/DisplayJS/wiki/$.median())
