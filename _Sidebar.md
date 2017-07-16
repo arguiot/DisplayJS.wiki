@@ -2,6 +2,7 @@
 - [The Core Languages](https://github.com/arguiot/DisplayJS/wiki/The-Core-language)
 - [Getting Started: Installation](https://github.com/arguiot/DisplayJS/wiki/Getting-Started:-installation)
 - [The Basics (`$.var()` + `$.target()`)](https://github.com/arguiot/DisplayJS/wiki/The-basics:-$.var()---$.target())
+- [Developing for DisplayJS](https://github.com/arguiot/DisplayJS/wiki/Developing-for-DisplayJS)
 - #### Reference
   * [`$.select()`](https://github.com/arguiot/DisplayJS/wiki/$.select())
   * [Text related](https://github.com/arguiot/DisplayJS/wiki/Text-related)
