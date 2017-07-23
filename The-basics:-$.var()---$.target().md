@@ -38,6 +38,8 @@ $.var(push) // push if the render interval in milliseconds, but if push = true, 
 ```
 As I said, do not use the live rendering method, because it requires to be in an array, not in the window and also requires to have an object that changes at least every 100ms. [Here](https://display.js.org/#example2) is a good example of the $.var() function.
 
+By the way, this function contains aliases which are `$.render()` & `$.renderVariables()`
+
 ## $.target()
 The target function is also super important. This function is basically the link between variables and inputs. We'll see how cool 😎 is this function through a concrete example 😉.
 
