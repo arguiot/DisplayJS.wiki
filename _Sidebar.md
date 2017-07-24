@@ -27,6 +27,7 @@
   * [Fade effects](https://github.com/arguiot/DisplayJS/wiki/Fade-effects)
   * [`$.extend()`](https://github.com/arguiot/DisplayJS/wiki/$.extend())
   - #### Math / array manipulation
+     * [`$.math()`](https://github.com/arguiot/DisplayJS/wiki/$.math())
      * [`$.range()`](https://github.com/arguiot/DisplayJS/wiki/$.range())
      * [`$.arange()`](https://github.com/arguiot/DisplayJS/wiki/$.arange())
      * [`$.linespace()`](https://github.com/arguiot/DisplayJS/wiki/$.linespace())
