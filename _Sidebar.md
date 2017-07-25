@@ -14,6 +14,7 @@
   * [`$.on()`](https://github.com/arguiot/DisplayJS/wiki/$.on())
   * [`$.onEvent()`](https://github.com/arguiot/DisplayJS/wiki/$.onEvent())
   * [`$.ready()`](https://github.com/arguiot/DisplayJS/wiki/$.ready())
+  * [Scroll API](https://github.com/arguiot/DisplayJS/wiki/Scroll-API)
   * [`$.all()`](https://github.com/arguiot/DisplayJS/wiki/$.all())
   * [`$.clone()`](https://github.com/arguiot/DisplayJS/wiki/$.clone())
   * [`$.is()`](https://github.com/arguiot/DisplayJS/wiki/$.is())
