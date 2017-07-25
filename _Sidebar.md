@@ -26,6 +26,9 @@
   * [`$.getStyle()`](https://github.com/arguiot/DisplayJS/wiki/$.getStyle())
   * [Fade effects](https://github.com/arguiot/DisplayJS/wiki/Fade-effects)
   * [`$.extend()`](https://github.com/arguiot/DisplayJS/wiki/$.extend())
+  * [`$.dynamic()`](https://github.com/arguiot/DisplayJS/wiki/$.dynamic())
+  * [`$.parent()`](https://github.com/arguiot/DisplayJS/wiki/$.parent())
+  * [Elements-Nodes](https://github.com/arguiot/DisplayJS/wiki/Elements-Nodes)
   - #### Math / array manipulation
      * [`$.math()`](https://github.com/arguiot/DisplayJS/wiki/$.math())
      * [`$.range()`](https://github.com/arguiot/DisplayJS/wiki/$.range())
