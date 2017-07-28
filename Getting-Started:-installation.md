@@ -38,7 +38,7 @@ Currently, we have only 3 official CDNs, if you guys want DisplayJS another cdn,
 **CDNJS** - *By far the fastest / best for production*
 ```html
 // Make sure to change the version                              v
-<script src="https://cdnjs.cloudflare.com/ajax/libs/DisplayJS/0.3.2/display.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/DisplayJS/1.0.0/display.min.js"></script>
 ```
 - ### Alternatives
 Download the repo:
