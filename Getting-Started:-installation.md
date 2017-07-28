@@ -6,7 +6,7 @@ Before installing DisplayJS, you need to know that DisplayJS comes in 4 differen
 - `display.js`          : not-minified - written in normal JavaScript | Most heavyweight file
 - `display.min.js`      : minified - written in normal JavaScript | Lightweight file
 - `display.es6.js`      : not-minified - written in ECMAScript 6+, optimized for modern browsers | Most heavyweight file
-- `display.es6.min.js`  : minified - written in ECMAScript 6+, optimized for modern browsers | Most heavyweight file
+- `display.es6.min.js`  : minified - written in ECMAScript 6+, optimized for modern browsers | Most lightweight file
 # Installation
 
 There are multiple ways of installing DisplayJS.
