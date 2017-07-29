@@ -12,7 +12,7 @@ When you want to develop plugins, your work will only consist of creating functi
 JS:
 ```javascript
 // You can change the "myFunctionName" by your custom name
-$.fn().myFunctionName = function (args) {
+$.fn.myFunctionName = function (args) {
    // If you don't want to use JSON for your arguments, you can but we recommend using it.
    var arg = $.extend({ text: "Hello World 🌎!" }, args);
    alert(arg.text)
