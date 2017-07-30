@@ -30,6 +30,8 @@
   * [`$.dynamic()`](https://github.com/arguiot/DisplayJS/wiki/$.dynamic())
   * [`$.parent()`](https://github.com/arguiot/DisplayJS/wiki/$.parent())
   * [Elements-Nodes](https://github.com/arguiot/DisplayJS/wiki/Elements-Nodes)
+  * [`$.component()`](https://github.com/arguiot/DisplayJS/wiki/$.component())
+  * [`$.time_rel()`](https://github.com/arguiot/DisplayJS/wiki/$.time_rel())
   - #### Math / array manipulation
      * [`$.math`](https://github.com/arguiot/DisplayJS/wiki/$.math)
      * [`$.range()`](https://github.com/arguiot/DisplayJS/wiki/$.range())
