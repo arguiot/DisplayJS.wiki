@@ -32,7 +32,7 @@ var lines = [
 var text = $.select(".text")
 
 for (let i in lines) {
-	$.append(text, i + " " + i + "<br>")
+	$.append(text, lines.indexOf(i) + " " + i + "<br>")
 }
 ```
 ----
