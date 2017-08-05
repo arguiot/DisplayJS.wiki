@@ -68,6 +68,8 @@ This snippet will, when you start typing your name, say:
 
 You can try it on the example section [here](https://display.js.org/#example1)
 
+⚠️ The `$.target()` can accept a callback function to to other things than just render, but if you're using this method, the `$.var()` function won't be automatically called, so don't forget to do it manually 😊.
+
 Now, you can continue reading the docs in the way you want to understand DisplayJS 😊
 ----
 
