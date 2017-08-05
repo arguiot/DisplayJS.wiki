@@ -11,6 +11,7 @@
   * [`$.repeat()`](https://github.com/arguiot/DisplayJS/wiki/$.repeat())
   * [`$.custom()`](https://github.com/arguiot/DisplayJS/wiki/$.custom())
   * [`$.live()`](https://github.com/arguiot/DisplayJS/wiki/$.live())
+  * [`$.load()`](https://github.com/arguiot/DisplayJS/wiki/$.load())
   * [`$.on()`](https://github.com/arguiot/DisplayJS/wiki/$.on())
   * [`$.onEvent()`](https://github.com/arguiot/DisplayJS/wiki/$.onEvent())
   * [`$.ready()`](https://github.com/arguiot/DisplayJS/wiki/$.ready())
