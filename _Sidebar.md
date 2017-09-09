@@ -34,6 +34,8 @@
   * [`$.component()`](https://github.com/arguiot/DisplayJS/wiki/$.component())
   * [`$.time_ago()`](https://github.com/arguiot/DisplayJS/wiki/$.time_ago())
   * [`$.copy()`](https://github.com/arguiot/DisplayJS/wiki/$.copy())
+  * [`$.then()`](https://github.com/arguiot/DisplayJS/wiki/$.then())
+  * [`$.sleep`](https://github.com/arguiot/DisplayJS/wiki/$.sleep())
   - #### Math / array manipulation
      * [`$.math`](https://github.com/arguiot/DisplayJS/wiki/$.math)
      * [`$.range()`](https://github.com/arguiot/DisplayJS/wiki/$.range())
