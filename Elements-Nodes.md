@@ -33,6 +33,9 @@ This function will simply return `true` or `false` if the object that you gave i
 
 ⚠️ As the `$.isNode()` function, **do not use the `$.select()` / `$.s()` function to select something. Use instead the `$.single()` function or native JavaScript functions.**
 
+# `$.toNodeList`
+This function will take as argument a single element (`$.single()`), and will convert it to a NodeList with this element
+
 ----
 
 ### ⚠️ Questions?
