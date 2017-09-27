@@ -36,7 +36,7 @@ window.setInterval(function() {
 }, 1000)
 ```
 # `$.after()` & `$.before()`
-These function will basically insert adjascent HTML after and before the selected element.
+These function will basically insert adjacent HTML after and before the selected element.
 #### Example
 HTML:
 ```html
