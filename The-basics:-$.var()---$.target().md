@@ -38,6 +38,20 @@ $.var(push) // push if the render interval in milliseconds, but if push = true, 
 ```
 As I said, do not use the live rendering method, because it requires to be in an array, not in the window and also requires to have an object that changes at least every 100ms. [Here](https://display.js.org/#example2) is a good example of the $.var() function.
 
+In `v2.1`, you can use objects with a `.`:
+```html
+<p var="person.name"></p>
+<p var="person.address.city"></p>
+```
+```js
+// Create a var for Display.JS. You don't have to add the $ var, you can change the name.
+var $ = new DisplayJS(window);
+// Create an object 'person' who's name is 'Kevin', and he lives in New York.
+var person = {name: 'Kevin', address: {city:'New-York'}};
+// Rendering the DOM
+$.var();
+```
+
 By the way, this function contains aliases which are `$.render()` & `$.renderVariables()`
 
 ## $.target()
