@@ -1,6 +1,6 @@
 # DisplayJS' core language
 
-DisplayJS is a JavaScript framework that you can use for almost any of your web projects. And to make it easier to learn, we'll see how most of the functions believe.
+DisplayJS is a JavaScript framework that you can use for almost any of your web projects. And to make it easier to learn, we'll see how most of the functions behaves.
 
 Most of them are made to interact with elements in the DOM, and they are designed like that:
 ```javascript
